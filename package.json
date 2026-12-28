@@ -54,7 +54,7 @@
     "zod": "^4.5.4"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.5.0",
+    "@sxzz/eslint-config": "^9.0.0",
     "@types/node": "^26.4.0",
     "@typescript/native-preview": "7.0.0-dev.20260707.2",
     "@unocss/eslint-plugin": "^66.9.1",
